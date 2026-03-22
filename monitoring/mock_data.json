@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Learn Django Fast",
+    "body": "Django is a powerful Python framework for web development.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Python Best Practices",
+    "body": "Tips for writing clean Python code with automation in mind.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Cooking Tips",
+    "body": "Best recipes for beginners.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Data Pipeline Architecture",
+    "body": "Building scalable data pipelines with modern tools.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Automation in Modern Industry",
+    "body": "How automation is transforming manufacturing.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  },
+  {
+    "title": "Web Development Trends",
+    "body": "Django and Python continue to dominate backend development.",
+    "source": "mock",
+    "last_updated": "2026-03-20T10:00:00Z"
+  }
+]
